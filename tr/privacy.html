@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gizlilik Politikası · Rüya Günlüğü</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<main>
+<header><a class="home" href="index.html">Rüya Günlüğü</a><nav class="lang"><a href="../privacy.html">English</a></nav></header>
+
+<h1>Gizlilik Politikası</h1>
+<p class="muted">Son güncelleme: 12 Aralık 2026</p>
+
+<p>Rüya Günlüğü ("uygulama") Android için bir rüya defteridir. Rüyalar kişiseldir; bu yüzden uygulama senin hakkında mümkün olduğunca az şey tutacak şekilde yapıldı. Bu metin neyin toplandığını, neden toplandığını, nereye gittiğini ve ne kadar tutulduğunu anlatır.</p>
+
+<div class="card">
+<strong>Kısaca</strong>
+<ul>
+<li>Rüyaların <strong>telefonunda</strong> durur. Telefondan sadece Lucy'den yorum istediğinde ya da bulut yedeğini açarsan çıkar.</li>
+<li>İsimli ya da e-postalı bir hesap açman gerekmez. Uygulama seni anonim bir kimlikle tanır.</li>
+<li>Lucy'nin yorumlarını yapay zekâ (Anthropic'in Claude modeli) yazar. Adın, e-postan ve hesap kimliğin ona hiç gönderilmez; rüyaların yapay zekâ eğitiminde kullanılmaz.</li>
+<li>Reklam yok, reklam takibi yok, veri satışı yok.</li>
+<li>Her şeyi uygulamanın içinden dışa aktarabilir ya da silebilirsin.</li>
+</ul>
+</div>
+
+<h2>1. Biz kimiz</h2>
+<p>Uygulamayı bağımsız geliştirici {{DEVELOPER_NAME}} ({{COUNTRY}}) yayınlar; verilerinden o sorumludur. İletişim: <a href="mailto:tpclabssupport@gmail.com">tpclabssupport@gmail.com</a>.</p>
+
+<h2>2. Ne toplanır, neden</h2>
+<table>
+<tr><th>Veri</th><th>Neden</th><th>Nerede durur</th></tr>
+<tr><td>Rüyaların: metin, başlık, tarih, duygular, etiketler, berrak rüya/kâbus işaretleri, Lucy'nin yorumları</td><td>Rüya defteri tutabilmen için</td><td>Telefonunda. Sunucumuzda sadece bulut yedeğini açarsan.</td></tr>
+<tr><td>Yorum istediğin anda rüya metni, seçtiğin duygular ve etiketler, uygulama dilin</td><td>Lucy'nin yorumu yazabilmesi için</td><td>Sunucumuz üzerinden Anthropic'e gider, yorum telefonuna döner. Sunucumuz rüyayı da yorumu da kaydetmez.</td></tr>
+<tr><td>Anonim hesap kimliği, plan (ücretsiz/Pro), kullanılan yorum sayısı ve son ücretsiz yorumun tarihi, günlük sayı</td><td>Ücretsiz yorum haklarını verebilmek ve adil kullanım sınırını uygulamak için</td><td>Sunucumuz (Supabase)</td></tr>
+<tr><td>"Bildir" butonuyla gönderdiğin raporlar: sebep, istersen yazdığın not ve bildirilen yorum</td><td>Lucy'nin cevaplarını incelemek ve iyileştirmek için</td><td>Sunucumuz (Supabase)</td></tr>
+<tr><td>Abonelik durumu (Pro alırsan)</td><td>Pro'yu açmak için</td><td>Google Play ve RevenueCat. Kart bilgilerini hiçbir zaman görmeyiz.</td></tr>
+<tr><td>Çökme raporları: cihaz modeli, Android sürümü, uygulama sürümü, hata</td><td>Çökmeleri bulup düzeltmek için</td><td>Sentry. Çökme raporlarında rüyaların yer almaz.</td></tr>
+</table>
+<p>Dil, görünüm, hatırlatma saati ve uygulama kilidi gibi ayarlar telefonunda kalır. Sabah hatırlatması telefonun kendi bildirimidir, sunucumuzu kullanmaz.</p>
+<p>Rüyanı mikrofonla anlatırsan konuşma, telefonunun konuşma tanıma hizmeti (Android / Google) tarafından yazıya çevrilir ve Google'ın koşullarına tabidir. Uygulama ses kaydı tutmaz.</p>
+
+<h2>3. Hukuki dayanak</h2>
+<p>Rüyalar bir insan hakkında çok şey söyleyebilir; bu yüzden onları sadece uygulamayı ilk açtığında rıza ekranında verdiğin <strong>açık rızana</strong> dayanarak işleriz. Rızanı istediğin zaman, uygulamadan hesabını ve verilerini silerek geri alabilirsin. Abonelikler seninle yaptığımız sözleşmeyi yerine getirmek için işlenir. Çökme raporları uygulamanın çalışır kalmasındaki meşru menfaatimize dayanır.</p>
+
+<h2>4. Veriyi alan hizmetler</h2>
+<ul>
+<li><strong>Anthropic</strong> (Claude yapay zekâsı): Lucy'nin yorumlarını yazar. Sadece rüya metnini, seçtiğin duygu ve etiketleri ve dili alır. Anthropic'in ticari koşullarına göre bu veri modellerini eğitmekte kullanılmaz ve sadece sınırlı bir süre tutulur. <a href="https://www.anthropic.com/legal/privacy">Anthropic gizlilik</a></li>
+<li><strong>Supabase</strong>: sunucumuz ve veritabanımız (anonim hesap, hak sayaçları, raporlar ve isteğe bağlı bulut yedeği). <a href="https://supabase.com/privacy">Supabase gizlilik</a></li>
+<li><strong>Google Play</strong> ve <strong>RevenueCat</strong>: Pro aboneliği ve satın alma durumu. <a href="https://policies.google.com/privacy">Google gizlilik</a> · <a href="https://www.revenuecat.com/privacy">RevenueCat gizlilik</a></li>
+<li><strong>Sentry</strong>: çökme raporları. <a href="https://sentry.io/privacy/">Sentry gizlilik</a></li>
+</ul>
+<p>Bu hizmetler veriyi senin ülkenin dışında (örneğin AB'de ya da ABD'de) işleyebilir. Bu durumda veri koruma mevzuatının istediği güvenceleri (örneğin standart sözleşme maddeleri) kullanırlar.</p>
+
+<h2>5. Ne kadar tutulur</h2>
+<ul>
+<li>Telefonundaki rüyalar: sen silene, hesabını silene ya da uygulamayı kaldırana kadar.</li>
+<li>Bulut yedeği (açtıysan): kapatana ya da hesabını silene kadar.</li>
+<li>Anonim hesap, sayaçlar ve raporlar: hesabını silene kadar.</li>
+<li>Çökme raporları: en fazla 90 gün.</li>
+</ul>
+
+<h2>6. Seçeneklerin ve hakların</h2>
+<ul>
+<li><strong>Dışa aktar:</strong> Ayarlar → Verilerimi dışa aktar, bütün rüyalarını tek bir dosyaya kaydeder.</li>
+<li><strong>Sil:</strong> Ayarlar → Hesabımı ve verilerimi sil, telefonundaki rüyaları, anonim hesabını ve sunucumuzda ona bağlı her şeyi siler. Bkz. <a href="delete.html">verilerini nasıl silersin</a>.</li>
+<li>Verilerinin bir kopyasını isteme, düzeltilmesini, silinmesini ya da kullanımının sınırlanmasını isteme hakların vardır (KVKK ve GDPR). Veri koruma kurumuna (Türkiye'de KVKK, İngiltere'de ICO) şikâyette bulunabilirsin. Bize yaz: <a href="mailto:tpclabssupport@gmail.com">tpclabssupport@gmail.com</a>.</li>
+</ul>
+
+<h2>7. Güvenlik</h2>
+<p>Sunucumuzla bütün bağlantılar şifrelidir (HTTPS). Sunucuda her hesap sadece kendi verisine ulaşabilir. Ayarlar'dan uygulama kilidini (parmak izi ya da telefonunun PIN'i) de açabilirsin.</p>
+
+<h2>8. Yaş</h2>
+<p>Uygulama 18 yaş ve üzeri içindir. Çocuklardan bilerek veri toplamayız.</p>
+
+<h2>9. Değişiklikler</h2>
+<p>Bu politika değişirse yukarıdaki tarihi güncelleriz; önemli değişiklikleri uygulamada da haber veririz.</p>
+</main>
+</body>
+</html>
