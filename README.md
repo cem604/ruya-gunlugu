@@ -1,3 +1,3 @@
-# Dream Journal / Rüya Günlüğü
+# Cloudream
 
-Privacy policy, terms of use and data deletion pages for the Dream Journal Android app.
+Privacy policy, terms of use and data deletion pages for the Cloudream Android app.
